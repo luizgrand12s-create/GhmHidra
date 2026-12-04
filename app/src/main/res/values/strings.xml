@@ -1,3 +1,17 @@
 <resources>
-    <string name="app_name">My Application</string>
+    <string name="app_name">Geometry Injector</string>
+    <string name="header_title">CART3R // GEOMETRY INJECTOR 0.1</string>
+    <string name="status_ready">STATUS: READY | Captured meshes: %1$d</string>
+    <string name="status_prefix">STATUS: %1$s | Captured meshes: %2$d</string>
+    <string name="status_exported">EXPORTED: %1$s | %2$d bytes</string>
+    <string name="status_export_error">EXPORT ERROR: %1$s</string>
+    <string name="btn_capture">CAPTURE</string>
+    <string name="btn_human_only_off">HUMAN ONLY: OFF</string>
+    <string name="btn_human_only_on">HUMAN ONLY: ON</string>
+    <string name="btn_stop">STOP</string>
+    <string name="btn_export_glb">EXPORT GLB</string>
+    <string name="msg_no_geometry">No geometry captured.</string>
+    <string name="msg_glb_saved">GLB saved: %1$s</string>
+    <string name="msg_export_failed">Export failed: %1$s</string>
+    <string name="cd_gl_viewport">OpenGL ES 2.0 geometry capture preview</string>
 </resources>

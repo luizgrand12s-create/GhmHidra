@@ -1,6 +1,6 @@
 {
-  "name": "",
-  "description": "",
+  "name": "Geometry Injector",
+  "description": "OpenGL ES 2.0 geometry capture and GLB exporter for Android.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
